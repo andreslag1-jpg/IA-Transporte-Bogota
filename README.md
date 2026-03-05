@@ -20,4 +20,9 @@ Este proyecto desarrolla un estudio de caso utilizando Python para analizar come
 - Pruebas automatizadas del sistema
 - Visualización de resultados
 
-Este proyecto fue desarrollado como parte de un taller académico de Inteligencia Artificial.
+## Instalación
+
+Para instalar las dependencias del proyecto ejecutar:
+
+pip install -r requirements.txt
+
